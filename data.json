@@ -1,5 +1,5 @@
 {
-  "updated": "Nov 23, 2026",
+  "updated": "Nov 26, 2026",
   "intro": "Everything I'm building for you and Bridge and Bone, in one place, updated as things ship. Check back anytime.",
   "book": {
     "name": "Girl, Peach",
@@ -26,6 +26,10 @@
         "label": "Nov 19 story \"Grammie's Pink Drink\": published, with the Thanksgiving Table printable for subscribers",
         "status": "live",
         "link": "https://littlehingesjulie.substack.com/p/grammies-pink-drink"
+      },
+      {
+        "label": "Nov 26 story \"I Guarantee\": published for Thanksgiving",
+        "status": "live"
       },
       {
         "label": "Daily posts on Instagram, Facebook, and TikTok: scheduled through Dec 9, about 3,700 views so far (organic)",
@@ -81,7 +85,7 @@
         "status": "live"
       },
       {
-        "label": "Copy editor booked: a memoir specialist, editing Dec 14 to Jan 4",
+        "label": "Copy editor booked: a memoir specialist, editing starts Dec 15 and runs about 3 weeks",
         "status": "live"
       },
       {
@@ -89,27 +93,35 @@
         "status": "live"
       },
       {
-        "label": "Story Bible + Voice Standard: first draft done, I review it before it comes to you",
+        "label": "Story Bible + Voice Standard: first draft done, I review it, then we go over it together around Dec 2",
         "status": "wip"
       },
       {
-        "label": "Notes on 30 Substack writers: done, coming to you next",
+        "label": "Notes on 30 Substack writers: done, coming to you with the Story Bible around Dec 2",
         "status": "wip"
       },
       {
-        "label": "Cover designer: searching now, hired by Nov 24",
+        "label": "Book cover: I'm designing it myself, and you approved the direction",
         "status": "wip"
       },
       {
-        "label": "Small Meta ad test (paid): next, and running it is all on my side",
+        "label": "Podcast guest profile: drafted, I review it Nov 30, then you record a short pitch video from my script",
+        "status": "wip"
+      },
+      {
+        "label": "Release form for people in the book: drafted, I review it, then it comes to you",
+        "status": "wip"
+      },
+      {
+        "label": "Shared Google folder for your photos and writing: being set up",
+        "status": "wip"
+      },
+      {
+        "label": "Small Meta ad test (paid): starts early December, and running it is all on my side",
         "status": "next"
       },
       {
-        "label": "Podcast guest profile: I set it up, and you record a short pitch video from my script",
-        "status": "next"
-      },
-      {
-        "label": "Podcast pitching: about 30 shows, starting week of Nov 30",
+        "label": "Podcast pitching to shows directly: once your guest profile is live",
         "status": "next"
       },
       {
@@ -177,16 +189,12 @@
         "status": "live"
       },
       {
+        "label": "Release kit + catalog plan for the next Bridge and Bone songs: done",
+        "status": "live"
+      },
+      {
         "label": "Playlist pitching: 5 solid placements so far",
         "status": "wip"
-      },
-      {
-        "label": "Release kit + catalog plan for the next Bridge and Bone songs",
-        "status": "wip"
-      },
-      {
-        "label": "Next single: art direction kickoff with John",
-        "status": "next"
       }
     ]
   },
@@ -235,7 +243,9 @@
     "YouTube channel moved to a Brand Account",
     "Our 90-minute book interview recorded Nov 22",
     "Copy editor booked for Dec 14 to Jan 4",
-    "Little Hinges: 68 readers and a 70% open rate"
+    "Little Hinges: 68 readers and a 70% open rate",
+    "\"I Guarantee\" published Nov 26, our Thanksgiving story",
+    "Bridge and Bone release kit and catalog plan done"
   ],
   "links": [
     {
@@ -314,6 +324,6 @@
       ]
     }
   ],
-  "thisWeek": "Book: Little Hinges is at 68 readers with a 70% open rate, and Sunday's 90-minute interview gave us great material for the book and for new clips. Your copy editor is booked, a memoir specialist who works through the manuscript Dec 14 to Jan 4, and The Plan to Finish the Book is in your inbox as a Google Doc. Your YouTube channel is now a Brand Account, so I can help run it from here. Song: Still We Rise playlist pitching has 5 solid placements so far, and the release kit for the next songs is underway.",
-  "next": "Book: I'm setting up your podcast guest profile, and all I'll need from you is a short pitch video, with a script from me. Notes on 30 Substack writers and the Story Bible come to you next, and Thursday's story goes out at 7am ET as always. The cover designer search and the small paid Meta test are on my side, so nothing for you to do there. Song: art direction for the next single kicks off with John once the holiday week is behind us."
+  "thisWeek": "Book: Happy Thanksgiving! \"I Guarantee\" went out this morning, and Don's line is a lovely one to carry to the table today. Your copy editor starts Dec 15, the cover is coming along on my side with the direction you approved, and your podcast guest profile and the release form are both drafted and in my review. Little Hinges is at 68 readers with a 70% open rate. Song: the release kit and catalog plan for the next Bridge and Bone songs are done, and Still We Rise playlist pitching has 5 solid placements so far.",
+  "next": "Book: I review your podcast guest profile on Nov 30, and then all I'll need from you is a short pitch video, with a script from me. Around Dec 2 we go over the Story Bible and the writer notes together, and Thursday's story goes out at 7am ET as always. The small paid Meta test starts in early December and is all on my side, so nothing for you to do there. Song: playlist pitching for Still We Rise keeps going, and I'll share news on the next song as it comes together."
 }

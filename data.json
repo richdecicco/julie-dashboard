@@ -98,6 +98,10 @@
         "status": "live"
       },
       {
+        "label": "Podcast guest profile: set up Nov 30, with the pitch video you recorded",
+        "status": "live"
+      },
+      {
         "label": "Story Bible + Voice Standard: updated Nov 28 with your latest interview, and we go over it together around Dec 2",
         "status": "wip"
       },
@@ -107,10 +111,6 @@
       },
       {
         "label": "Book cover: I'm designing it myself, and you approved the direction",
-        "status": "wip"
-      },
-      {
-        "label": "Podcast guest profile: drafted, I review it Nov 30, then you record a short pitch video from my script",
         "status": "wip"
       },
       {
@@ -126,7 +126,7 @@
         "status": "next"
       },
       {
-        "label": "Podcast pitching to shows directly: once your guest profile is live",
+        "label": "Podcast pitching to shows directly: later, after the guest profile has had time to work",
         "status": "next"
       },
       {
@@ -252,7 +252,8 @@
     "\"I Guarantee\" published Nov 26, our Thanksgiving story",
     "Bridge and Bone release kit and catalog plan done",
     "Little Hinges: 82 readers",
-    "Your YouTube connected for posting, so every short goes there too"
+    "Your YouTube connected for posting, so every short goes there too",
+    "Podcast guest profile set up Nov 30, with your pitch video"
   ],
   "links": [
     {
@@ -336,6 +337,6 @@
       ]
     }
   ],
-  "thisWeek": "Book: This week starts with today's call: your month two recap, the Little Hinges \"why\" segment, and a couple of quick takes of your podcast pitch video. Your YouTube is now connected for posting, so every short we make goes there too, with nothing extra for you to do. Little Hinges is at 82 readers with a 70% open rate, and your copy editor starts Dec 15. Song: Still We Rise playlist pitching has 5 solid placements so far, and the release kit and catalog plan for the next songs are done.",
-  "next": "Book: I turn what we record today into short videos for Instagram, Facebook, TikTok, and YouTube, and I'll check with you before any of them run as ads. Around Dec 2 we go over the Story Bible and the writer notes together, ahead of the Dec 11 manuscript lock. The small paid Meta test starts in early December and is all on my side, so nothing for you to do there. Song: playlist pitching for Still We Rise keeps going, and I'll share news on the next song as it comes together."
+  "thisWeek": "Book: Thank you for today's call. Your podcast guest profile is set up, with the pitch video you recorded, so hosts can find you now, and I'll send you the host intro for a quick look. Your YouTube is connected for posting too, so every short we make goes there, with nothing extra for you to do. Little Hinges is at 82 readers with a 70% open rate, and your copy editor starts Dec 15. Song: Still We Rise playlist pitching has 5 solid placements so far, and the release kit and catalog plan for the next songs are done.",
+  "next": "Book: I turn our recorded talks into short videos for Instagram, Facebook, TikTok, and YouTube, and I'll check with you before any of them run as ads. Around Dec 2 we go over the Story Bible and the writer notes together, ahead of the Dec 11 manuscript lock. The small paid Meta test starts in early December and is all on my side, so nothing for you to do there. Song: playlist pitching for Still We Rise keeps going, and I'll share news on the next song as it comes together."
 }

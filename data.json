@@ -1,16 +1,16 @@
 {
-  "updated": "Nov 30, 2026",
+  "updated": "Dec 3, 2026",
   "intro": "Everything I'm building for you and Bridge and Bone, in one place, updated as things ship. Check back anytime.",
   "book": {
     "name": "Girl, Peach",
-    "phase": "Phase 1 · Building your audience · launch Mon, Feb 23, 2027",
+    "phase": "Phase 1 · Building your audience · manuscript lock Dec 11 · launch Mon, Feb 23, 2027",
     "items": [
       {
         "label": "Book timeline agreed: launch Mon, Feb 23, 2027",
         "status": "live"
       },
       {
-        "label": "Little Hinges: 82 readers, 70% open rate, a new story every Thursday at 7am ET",
+        "label": "Little Hinges: 93 readers, a new story every Thursday at 7am ET",
         "status": "live",
         "link": "https://littlehingesjulie.substack.com"
       },
@@ -102,11 +102,24 @@
         "status": "live"
       },
       {
-        "label": "Story Bible + Voice Standard: updated Nov 28 with your latest interview, and we go over it together around Dec 2",
+        "label": "Dec 3 story \"Spic and Span\": published, with your rewrite",
+        "status": "live",
+        "link": "https://littlehingesjulie.substack.com/p/spic-and-span"
+      },
+      {
+        "label": "Your \"why\" interview: recorded Nov 30",
+        "status": "live"
+      },
+      {
+        "label": "Your Google Ads account: set up Dec 1, with your OK",
+        "status": "live"
+      },
+      {
+        "label": "Story Bible + Voice Standard: updated Nov 28 with your latest interview, and we go over it together before the Dec 11 manuscript lock",
         "status": "wip"
       },
       {
-        "label": "Notes on 30 Substack writers: done, coming to you with the Story Bible around Dec 2",
+        "label": "Notes on 30 Substack writers: done, coming to you with the Story Bible",
         "status": "wip"
       },
       {
@@ -122,8 +135,8 @@
         "status": "wip"
       },
       {
-        "label": "Small Meta ad test (paid): starts early December, and running it is all on my side",
-        "status": "next"
+        "label": "Small YouTube ad test (paid): 3 short ads from your \"why\" interview, Dec 1 to 14, in Google's review, and running it is all on my side",
+        "status": "wip"
       },
       {
         "label": "Podcast pitching to shows directly: later, after the guest profile has had time to work",
@@ -253,7 +266,11 @@
     "Bridge and Bone release kit and catalog plan done",
     "Little Hinges: 82 readers",
     "Your YouTube connected for posting, so every short goes there too",
-    "Podcast guest profile set up Nov 30, with your pitch video"
+    "Podcast guest profile set up Nov 30, with your pitch video",
+    "\"Spic and Span\" published Dec 3, with your rewrite",
+    "Little Hinges: 93 readers",
+    "Your \"why\" interview recorded Nov 30",
+    "Your Google Ads account set up Dec 1"
   ],
   "links": [
     {
@@ -337,6 +354,6 @@
       ]
     }
   ],
-  "thisWeek": "Book: Thank you for today's call. Your podcast guest profile is set up, with the pitch video you recorded, so hosts can find you now, and I'll send you the host intro for a quick look. Your YouTube is connected for posting too, so every short we make goes there, with nothing extra for you to do. Little Hinges is at 82 readers with a 70% open rate, and your copy editor starts Dec 15. Song: Still We Rise playlist pitching has 5 solid placements so far, and the release kit and catalog plan for the next songs are done.",
-  "next": "Book: I turn our recorded talks into short videos for Instagram, Facebook, TikTok, and YouTube, and I'll check with you before any of them run as ads. Around Dec 2 we go over the Story Bible and the writer notes together, ahead of the Dec 11 manuscript lock. The small paid Meta test starts in early December and is all on my side, so nothing for you to do there. Song: playlist pitching for Still We Rise keeps going, and I'll share news on the next song as it comes together."
+  "thisWeek": "Book: Thank you for rewriting so much of \"Spic and Span\" yourself. It went out Dec 3 and it sounds completely like you, and thank you too for your journal notes. Little Hinges is at 93 readers, and your small YouTube ad test (paid), built from your \"why\" interview, is in Google's review now, with all the running of it on my side. Song: Still We Rise playlist pitching has 5 solid placements so far.",
+  "next": "Book: I'm turning your \"why\" interview into short videos for Instagram, Facebook, TikTok, and YouTube, and I'll keep an eye on the ads and share how they do. When you have a moment before Dec 7, give the host intro on your podcast guest profile a quick OK. We go over the Story Bible and writer notes together ahead of the Dec 11 manuscript lock, and your copy editor starts Dec 15. Song: playlist pitching for Still We Rise keeps going, and I'll share news on the next song as it comes together."
 }

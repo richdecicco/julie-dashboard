@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 3, 2026",
+  "updated": "Dec 7, 2026",
   "intro": "Everything I'm building for you and Bridge and Bone, in one place, updated as things ship. Check back anytime.",
   "book": {
     "name": "Girl, Peach",
@@ -115,11 +115,15 @@
         "status": "live"
       },
       {
-        "label": "Story Bible + Voice Standard: updated Nov 28 with your latest interview, and we go over it together before the Dec 11 manuscript lock",
+        "label": "Story Bible: updated Dec 5 with your answers to the lock questions",
+        "status": "live"
+      },
+      {
+        "label": "Your manuscript review draft, with the new scenes: built Dec 5, I'm checking it, then you read it Dec 9",
         "status": "wip"
       },
       {
-        "label": "Notes on 30 Substack writers: done, coming to you with the Story Bible",
+        "label": "Notes on 30 Substack writers: done, coming to you soon",
         "status": "wip"
       },
       {
@@ -135,7 +139,7 @@
         "status": "wip"
       },
       {
-        "label": "Small YouTube ad test (paid): 3 short ads from your \"why\" interview, Dec 1 to 14, in Google's review, and running it is all on my side",
+        "label": "Small YouTube ad test (paid): 3 short ads, live Dec 1 to 14, pointing people to a Little Hinges story, and running it is all on my side",
         "status": "wip"
       },
       {
@@ -150,7 +154,7 @@
   },
   "song": {
     "name": "Still We Rise",
-    "phase": "Out now on every streaming app · next single in the works",
+    "phase": "Out now on every streaming app · 2027 plan for the next songs with the band",
     "items": [
       {
         "label": "Treatment shared with Bridge and Bone",
@@ -213,6 +217,10 @@
       {
         "label": "Playlist pitching: 5 solid placements so far",
         "status": "wip"
+      },
+      {
+        "label": "2027 plan for the next Bridge and Bone songs: drafted for our Dec 7 band meeting",
+        "status": "wip"
       }
     ]
   },
@@ -270,7 +278,8 @@
     "\"Spic and Span\" published Dec 3, with your rewrite",
     "Little Hinges: 93 readers",
     "Your \"why\" interview recorded Nov 30",
-    "Your Google Ads account set up Dec 1"
+    "Your Google Ads account set up Dec 1",
+    "Story Bible updated Dec 5 with your lock answers"
   ],
   "links": [
     {
@@ -354,6 +363,6 @@
       ]
     }
   ],
-  "thisWeek": "Book: Thank you for rewriting so much of \"Spic and Span\" yourself. It went out Dec 3 and it sounds completely like you, and thank you too for your journal notes. Little Hinges is at 93 readers, and your small YouTube ad test (paid), built from your \"why\" interview, is in Google's review now, with all the running of it on my side. Song: Still We Rise playlist pitching has 5 solid placements so far.",
-  "next": "Book: I'm turning your \"why\" interview into short videos for Instagram, Facebook, TikTok, and YouTube, and I'll keep an eye on the ads and share how they do. When you have a moment before Dec 7, give the host intro on your podcast guest profile a quick OK. We go over the Story Bible and writer notes together ahead of the Dec 11 manuscript lock, and your copy editor starts Dec 15. Song: playlist pitching for Still We Rise keeps going, and I'll share news on the next song as it comes together."
+  "thisWeek": "Book: Thank you for answering so many of my follow-up and lock questions. Your answers are already in the Story Bible, and your manuscript review draft with the new scenes is built and on its way to you. Little Hinges is at 93 readers, and the small YouTube ad test (paid) is live, pointing people to your stories, with all the running of it on my side. Song: Still We Rise playlist pitching has 5 solid placements so far, and the 2027 plan for our next songs is ready for the band.",
+  "next": "Book: You read the new passages Dec 9, and then we lock the manuscript on Dec 11 so your copy editor can start Dec 15. When you have a moment, give the host intro on your podcast guest profile a quick OK. Everything else this week is on my side. Song: we go over the 2027 plan together at the band meeting, and playlist pitching for Still We Rise keeps going."
 }

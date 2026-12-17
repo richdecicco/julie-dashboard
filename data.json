@@ -1,12 +1,12 @@
 {
-  "updated": "Dec 14, 2026",
+  "updated": "Dec 17, 2026",
   "intro": "Everything I'm building for you and Bridge and Bone, in one place, updated as things ship. Check back anytime.",
   "book": {
     "name": "Girl, Peach",
-    "phase": "Phase 1 · Building your audience · manuscript merged Dec 12 · copy edit starts Dec 15 · launch Mon, Feb 23, 2027",
+    "phase": "Phase 1 · Building your audience · copy edit under way, full edit back Jan 4 · launch Tue, Feb 23, 2027",
     "items": [
       {
-        "label": "Book timeline agreed: launch Mon, Feb 23, 2027",
+        "label": "Book timeline agreed: launch Tue, Feb 23, 2027",
         "status": "live"
       },
       {
@@ -90,7 +90,7 @@
         "status": "live"
       },
       {
-        "label": "Copy editor booked: a memoir specialist, editing starts Dec 15 and runs about 3 weeks",
+        "label": "Copy editor booked: a memoir specialist",
         "status": "live"
       },
       {
@@ -157,6 +157,14 @@
         "link": "https://docs.google.com/document/d/119uW1uODtItDwYXvVMdaBt36Stl2yRiFScPtPcoqA_E/edit"
       },
       {
+        "label": "Manuscript sent to your copy editor Dec 14, with your approved edits and a style sheet",
+        "status": "live"
+      },
+      {
+        "label": "Dec 17 story \"Let Them Stop Me\": published, with the Holiday Table printable for subscribers",
+        "status": "live"
+      },
+      {
         "label": "Notes on 30 Substack writers: done, coming to you soon",
         "status": "wip"
       },
@@ -165,11 +173,27 @@
         "status": "wip"
       },
       {
-        "label": "Release form for people in the book: drafted, I review it, then it comes to you",
+        "label": "Release packets for people in the book: form and signer list done, next I build each packet from your names and addresses",
         "status": "wip"
       },
       {
         "label": "Shared Google folder for your photos and writing: being set up",
+        "status": "wip"
+      },
+      {
+        "label": "Copy edit: first two chapters came back Dec 16, full edit due back Jan 4",
+        "status": "wip"
+      },
+      {
+        "label": "Invitation for your Jan 14 evening: template ready, waiting on your guest list",
+        "status": "wip"
+      },
+      {
+        "label": "Hallway posters for Jan 14: designed, I'm finishing the print files for you",
+        "status": "wip"
+      },
+      {
+        "label": "QR code for your phone, pointing to juliecrotty.com: made, on its way to you",
         "status": "wip"
       },
       {
@@ -181,15 +205,7 @@
         "status": "next"
       },
       {
-        "label": "Speaking test run: Thu, Jan 14 at The Dupont Circle Hotel, a short filmed talk and Q&A with friends",
-        "status": "next"
-      },
-      {
-        "label": "Your final OK on the manuscript, then the clean file goes to your copy editor",
-        "status": "next"
-      },
-      {
-        "label": "Dec 17 story: from your holiday table stories",
+        "label": "Speaking test run: Thu, Jan 14 at The Dupont Circle Hotel, booked, a short filmed talk and Q&A with friends",
         "status": "next"
       }
     ]
@@ -344,7 +360,11 @@
     "Daily posts scheduled Dec 13 to 20 on five networks (organic)",
     "Speaking test run set: The Dupont Circle Hotel, Jan 14",
     "Still We Rise playlist pitching wrapped with 5 solid placements",
-    "Little Hinges: 109 readers"
+    "Little Hinges: 109 readers",
+    "Manuscript sent to your copy editor Dec 14, with your approved edits",
+    "Hotel contract signed Dec 15 for your Jan 14 speaking test run",
+    "First two copy-edited chapters back Dec 16",
+    "\"Let Them Stop Me\" published Dec 17, with a Holiday Table printable for subscribers"
   ],
   "links": [
     {
@@ -433,6 +453,6 @@
       ]
     }
   ],
-  "thisWeek": "Book: Thank you for locking in The Dupont Circle Hotel for your Jan 14 test run, that was all you. Your first podcast interview on The Elisha Show is done, and your Nana story, \"Why Can't I Be Fine?\", went out Dec 10. Little Hinges is now at 109 readers. Your marked passages are merged into the manuscript, and your daily posts are scheduled through Dec 20 on five networks (organic). Song: playlist pitching for Still We Rise wrapped with 5 solid placements, and Layers of Light is set for Fri, Jan 29.",
-  "next": "Book: Your copy editor starts Dec 15 and works for about three weeks, so those weeks are on the editor and me. When you have a moment: give your final OK on the manuscript, forward the hotel contract when it arrives, and mark The Elisha Show interview complete on your podcast guest profile. Everything else, including the Dec 17 holiday story draft, is on my side. Song: Layers of Light masters are due Jan 8 for the Fri, Jan 29 release, and whenever you are ready, send me the rough lyrics for your song about your mom."
+  "thisWeek": "Book: \"Let Them Stop Me\" went out Dec 17 with the Holiday Table printable, and one reader has already downloaded it to bring to Christmas. Your manuscript is with your copy editor, and the first two chapters came back Dec 16 with small questions and very kind words about your writing. The hotel is booked for your Jan 14 speaking test run, and your hallway posters are designed. Song: Layers of Light is set for Fri, Jan 29, with masters due Jan 8.",
+  "next": "Book: What matters most is your replies to your copy editor's comments by Dec 23, about 20 minutes by your own guess, and I'll get the file back to him from there. When you have a moment, finish your guest list so the Jan 14 invitation can go out, and send me names and addresses for the release packets. Your photo picks can wait until Jan 4, and the rest is on my side. Song: John's final pass on Layers of Light comes next, and then a fresh copy goes to the band for a listen."
 }

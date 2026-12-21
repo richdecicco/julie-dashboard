@@ -1,16 +1,16 @@
 {
-  "updated": "Dec 17, 2026",
+  "updated": "Dec 21, 2026",
   "intro": "Everything I'm building for you and Bridge and Bone, in one place, updated as things ship. Check back anytime.",
   "book": {
     "name": "Girl, Peach",
-    "phase": "Phase 1 · Building your audience · copy edit under way, full edit back Jan 4 · launch Tue, Feb 23, 2027",
+    "phase": "Phase 1 · Building your audience · copy edit under way, full edit back Jan 4 · your speaking evening Jan 14 · launch Tue, Feb 23, 2027",
     "items": [
       {
         "label": "Book timeline agreed: launch Tue, Feb 23, 2027",
         "status": "live"
       },
       {
-        "label": "Little Hinges: 109 readers, a new story every Thursday at 7am ET",
+        "label": "Little Hinges: 112 readers, a new story every Thursday at 7am ET",
         "status": "live",
         "link": "https://littlehingesjulie.substack.com"
       },
@@ -165,15 +165,48 @@
         "status": "live"
       },
       {
+        "label": "Hallway signs for Jan 14: print files sent to you Dec 18, ready for ABC Printing",
+        "status": "live"
+      },
+      {
+        "label": "QR code for your phone, pointing to juliecrotty.com: sent to you Dec 18",
+        "status": "live"
+      },
+      {
+        "label": "Questions for Your Mom: live on your website since Dec 18, one card at a time, with a share button on every question",
+        "status": "live",
+        "link": "https://juliecrotty.com/questions"
+      },
+      {
+        "label": "Little Hinges welcome email: every new reader now gets all 47 questions to ask their mom",
+        "status": "live"
+      },
+      {
+        "label": "Your answers to your copy editor's first two chapters: all in the file Dec 20",
+        "status": "live"
+      },
+      {
+        "label": "Foreword: approved on our Dec 21 call",
+        "status": "live"
+      },
+      {
+        "label": "A question a day for your mom: 12 slideshows scheduled Dec 21 to Jan 1 on five networks, plus six new short videos through Jan 6 (organic)",
+        "status": "live"
+      },
+      {
+        "label": "Your weekly page of Substack writers: first one sent Dec 18, and from now on it is five a week, like you asked",
+        "status": "live"
+      },
+      {
         "label": "Notes on 30 Substack writers: done, coming to you soon",
         "status": "wip"
       },
       {
-        "label": "Book cover: I'm designing it myself, and you approved the direction",
+        "label": "Book cover: you approved the changes on our Dec 21 call, version two is next on my side",
         "status": "wip"
       },
       {
-        "label": "Release packets for people in the book: form and signer list done, next I build each packet from your names and addresses",
+        "label": "Release forms: ready, and you are mailing the first five this week",
         "status": "wip"
       },
       {
@@ -181,19 +214,15 @@
         "status": "wip"
       },
       {
-        "label": "Copy edit: first two chapters came back Dec 16, full edit due back Jan 4",
+        "label": "Copy edit: first two chapters go back to your copy editor by Dec 23, full edit due back Jan 4",
         "status": "wip"
       },
       {
-        "label": "Invitation for your Jan 14 evening: template ready, waiting on your guest list",
+        "label": "Invitation for your Jan 14 evening: built, I'm finishing the touch-ups, then it goes out to your guest list",
         "status": "wip"
       },
       {
-        "label": "Hallway posters for Jan 14: designed, I'm finishing the print files for you",
-        "status": "wip"
-      },
-      {
-        "label": "QR code for your phone, pointing to juliecrotty.com: made, on its way to you",
+        "label": "Christmas Eve and New Year's Eve stories: written and approved by you, I'm scheduling both",
         "status": "wip"
       },
       {
@@ -205,7 +234,11 @@
         "status": "next"
       },
       {
-        "label": "Speaking test run: Thu, Jan 14 at The Dupont Circle Hotel, booked, a short filmed talk and Q&A with friends",
+        "label": "Speaking test run: Thu, Jan 14 at The Dupont Circle Hotel, booked, a short filmed talk and Q&A with friends. The hotel is providing the microphone, lighting, and projection",
+        "status": "next"
+      },
+      {
+        "label": "Slideshow for Jan 14: I build it once your photos and document scans are in, by Jan 4",
         "status": "next"
       }
     ]
@@ -364,7 +397,16 @@
     "Manuscript sent to your copy editor Dec 14, with your approved edits",
     "Hotel contract signed Dec 15 for your Jan 14 speaking test run",
     "First two copy-edited chapters back Dec 16",
-    "\"Let Them Stop Me\" published Dec 17, with a Holiday Table printable for subscribers"
+    "\"Let Them Stop Me\" published Dec 17, with a Holiday Table printable for subscribers",
+    "Questions for Your Mom live Dec 18 at juliecrotty.com/questions",
+    "QR code for your phone and hallway sign print files sent Dec 18",
+    "First weekly page of Substack writers sent Dec 18",
+    "Christmas Eve and New Year's Eve stories written, and approved by you Dec 18",
+    "Your answers to your copy editor's first two chapters done Dec 20",
+    "Foreword approved Dec 21",
+    "All 47 questions added to the Little Hinges welcome email Dec 21",
+    "A question a day scheduled Dec 21 to Jan 1, plus six short videos through Jan 6 (organic)",
+    "Little Hinges: 112 readers"
   ],
   "links": [
     {
@@ -384,6 +426,11 @@
           "label": "Speaking page",
           "note": "Share this with groups that might invite you to speak",
           "url": "https://juliecrotty.com/speaking"
+        },
+        {
+          "label": "Questions for Your Mom",
+          "note": "Share this with friends who are seeing their moms",
+          "url": "https://juliecrotty.com/questions"
         },
         {
           "label": "Little Hinges",
@@ -453,6 +500,6 @@
       ]
     }
   ],
-  "thisWeek": "Book: \"Let Them Stop Me\" went out Dec 17 with the Holiday Table printable, and one reader has already downloaded it to bring to Christmas. Your manuscript is with your copy editor, and the first two chapters came back Dec 16 with small questions and very kind words about your writing. The hotel is booked for your Jan 14 speaking test run, and your hallway posters are designed. Song: Layers of Light is set for Fri, Jan 29, with masters due Jan 8.",
-  "next": "Book: What matters most is your replies to your copy editor's comments by Dec 23, about 20 minutes by your own guess, and I'll get the file back to him from there. When you have a moment, finish your guest list so the Jan 14 invitation can go out, and send me names and addresses for the release packets. Your photo picks can wait until Jan 4, and the rest is on my side. Song: John's final pass on Layers of Light comes next, and then a fresh copy goes to the band for a listen."
+  "thisWeek": "Book: Questions for Your Mom is live on your website, and a new question goes out on your socials every day through Jan 1. Little Hinges is at 112 readers, and everyone who joins now gets all 47 questions in the welcome email. You answered your copy editor's comments on the first two chapters, the foreword is approved, and you said yes to the cover changes. Song: Layers of Light is set for Fri, Jan 29, with masters due Jan 8.",
+  "next": "Book: Your list is short this week: mail the first five release forms, send me your final guest list and any other changes for the back cover, and post a question on your personal Facebook Wednesday and Christmas Day. Your photos, document scans, and the hallway signs can wait until Jan 4. I'm getting your pages back to your copy editor, finishing the invitation, and scheduling your two holiday stories, so enjoy a quiet Christmas. Song: John's final pass on Layers of Light comes next, and then a fresh copy goes to the band for a listen."
 }

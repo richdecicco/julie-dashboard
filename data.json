@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 21, 2026",
+  "updated": "Dec 24, 2026",
   "intro": "Everything I'm building for you and Bridge and Bone, in one place, updated as things ship. Check back anytime.",
   "book": {
     "name": "Girl, Peach",
@@ -198,6 +198,10 @@
         "status": "live"
       },
       {
+        "label": "Your answers on the first two chapters, plus the foreword: back with your copy editor Dec 22",
+        "status": "live"
+      },
+      {
         "label": "Notes on 30 Substack writers: done, coming to you soon",
         "status": "wip"
       },
@@ -206,7 +210,7 @@
         "status": "wip"
       },
       {
-        "label": "Release forms: ready, and you are mailing the first five this week",
+        "label": "Release forms: now by e-sign for 10 people instead of the mail. You text each person and send me their emails, and I send the forms",
         "status": "wip"
       },
       {
@@ -214,7 +218,7 @@
         "status": "wip"
       },
       {
-        "label": "Copy edit: first two chapters go back to your copy editor by Dec 23, full edit due back Jan 4",
+        "label": "Copy edit: full edit due back from your copy editor Jan 4",
         "status": "wip"
       },
       {
@@ -239,6 +243,10 @@
       },
       {
         "label": "Slideshow for Jan 14: I build it once your photos and document scans are in, by Jan 4",
+        "status": "next"
+      },
+      {
+        "label": "Back cover quotes: three readers get the book after Jan 4, quotes in by Jan 20",
         "status": "next"
       }
     ]
@@ -406,7 +414,8 @@
     "Foreword approved Dec 21",
     "All 47 questions added to the Little Hinges welcome email Dec 21",
     "A question a day scheduled Dec 21 to Jan 1, plus six short videos through Jan 6 (organic)",
-    "Little Hinges: 112 readers"
+    "Little Hinges: 112 readers",
+    "Your first two chapters and the foreword back with your copy editor Dec 22"
   ],
   "links": [
     {
@@ -500,6 +509,6 @@
       ]
     }
   ],
-  "thisWeek": "Book: Questions for Your Mom is live on your website, and a new question goes out on your socials every day through Jan 1. Little Hinges is at 112 readers, and everyone who joins now gets all 47 questions in the welcome email. You answered your copy editor's comments on the first two chapters, the foreword is approved, and you said yes to the cover changes. Song: Layers of Light is set for Fri, Jan 29, with masters due Jan 8.",
-  "next": "Book: Your list is short this week: mail the first five release forms, send me your final guest list and any other changes for the back cover, and post a question on your personal Facebook Wednesday and Christmas Day. Your photos, document scans, and the hallway signs can wait until Jan 4. I'm getting your pages back to your copy editor, finishing the invitation, and scheduling your two holiday stories, so enjoy a quiet Christmas. Song: John's final pass on Layers of Light comes next, and then a fresh copy goes to the band for a listen."
+  "thisWeek": "Book: Your answers on the first two chapters and the foreword are back with your copy editor, so the full edit is on track for Jan 4. Your release forms now go out by e-sign to 10 people, so there is nothing to print or mail. A new question for your mom keeps going out on your socials every day through Jan 1, and Little Hinges is at 112 readers. Song: Layers of Light is set for Fri, Jan 29, with masters due Jan 8.",
+  "next": "Book: Your list is short: text the people on your release list, send me their emails, and post a question on your personal Facebook on Christmas Day. Your photos and document scans can wait until Jan 4, when your copy edit comes back and the book goes to three readers for back cover quotes. I'm handling the rest, so enjoy a quiet Christmas. Song: John's final pass on Layers of Light comes next, and then a fresh copy goes to the band for a listen."
 }

@@ -1,9 +1,9 @@
 {
-  "updated": "Dec 28, 2026",
+  "updated": "Dec 31, 2026",
   "intro": "Everything I'm building for you and Bridge and Bone, in one place, updated as things ship. Check back anytime.",
   "book": {
     "name": "Girl, Peach",
-    "phase": "Phase 1 · Building your audience · copy edit under way, full edit back Jan 4 · your speaking evening Jan 14 · launch Tue, Feb 23, 2027",
+    "phase": "Phase 1 · Building your audience · full copy edit back Jan 4 · your speaking evening Jan 14 · launch Tue, Feb 23, 2027",
     "items": [
       {
         "label": "Book timeline agreed: launch Tue, Feb 23, 2027",
@@ -202,15 +202,24 @@
         "status": "live"
       },
       {
+        "label": "Invitations for your Jan 14 evening: sent Dec 22 to your guest list",
+        "status": "live"
+      },
+      {
+        "label": "Dec 24 story \"Covered in Sheets\": published for Christmas Eve",
+        "status": "live",
+        "link": "https://littlehingesjulie.substack.com/p/covered-in-sheets"
+      },
+      {
         "label": "Notes on 30 Substack writers: done, coming to you soon",
         "status": "wip"
       },
       {
-        "label": "Book cover: you approved the changes on our Dec 21 call, version two is next on my side",
+        "label": "Book cover: front is final and your back cover copy is in. Version two of the full wrap is next on my side",
         "status": "wip"
       },
       {
-        "label": "Release forms: now by e-sign for 10 people instead of the mail. You text each person and send me their emails, and I send the forms",
+        "label": "Release forms by e-sign for 10 people: the list is with you. You text each person and send me their emails, and I send the forms",
         "status": "wip"
       },
       {
@@ -222,11 +231,7 @@
         "status": "wip"
       },
       {
-        "label": "Invitation for your Jan 14 evening: built, I'm finishing the touch-ups, then it goes out to your guest list",
-        "status": "wip"
-      },
-      {
-        "label": "Christmas Eve and New Year's Eve stories: written and approved by you, I'm scheduling both",
+        "label": "New Year's Eve story \"A Hinge Year\": approved by you and scheduled for this morning, Dec 31",
         "status": "wip"
       },
       {
@@ -415,7 +420,10 @@
     "All 47 questions added to the Little Hinges welcome email Dec 21",
     "A question a day scheduled Dec 21 to Jan 1, plus six short videos through Jan 6 (organic)",
     "Little Hinges: 112 readers",
-    "Your first two chapters and the foreword back with your copy editor Dec 22"
+    "Your first two chapters and the foreword back with your copy editor Dec 22",
+    "Invitations for your Jan 14 evening sent Dec 22",
+    "Christmas Eve and New Year's Eve stories scheduled Dec 23",
+    "\"Covered in Sheets\" published Dec 24, our Christmas Eve story"
   ],
   "links": [
     {
@@ -509,6 +517,6 @@
       ]
     }
   ],
-  "thisWeek": "Book: This is a quiet holiday week for you, and that is the plan. Your copy editor is working through the full manuscript, with everything back on Jan 4. A new question for your mom keeps going out on your socials every day through Jan 1, and Little Hinges is at 112 readers. Song: Layers of Light is set for Fri, Jan 29, with masters due Jan 8.",
-  "next": "Book: Your list stays short: text the people on your release list and send me their emails, and gather your photos and document scans by Jan 4. That same day your copy edit comes back, and then the book goes to three readers for back cover quotes. Everything else, including the prep for your Jan 14 evening, is on my side. Song: the Layers of Light masters come in Jan 8, and then it gets ready for its Jan 29 release."
+  "thisWeek": "Book: Happy New Year's Eve! Your Christmas Eve story, \"Covered in Sheets,\" went out to your readers, and \"A Hinge Year\" is scheduled for this morning. Your invitations for Jan 14 went out Dec 22, and your copy editor is finishing the full manuscript for Jan 4. Song: Layers of Light is on track for Fri, Jan 29, with masters due Jan 8.",
+  "next": "Book: Jan 4 is a big day: your copy edit comes back, and your photos and document scans are due so I can build your Jan 14 slideshow. Your one other job is texting the people on your release list and sending me their emails, and I handle the forms from there. Then the book goes to three readers for back cover quotes, and I get everything ready for your evening on Jan 14. Song: the Layers of Light masters come in Jan 8, and then it gets ready for its Jan 29 release."
 }
